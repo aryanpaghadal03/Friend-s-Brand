@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://friends-brand.example/sitemap.xml

@@ -1,0 +1,25 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies & Build Output
+node_modules/
+dist/
+.vite/
+uploads/
+
+# Installers & Binaries
+*.msi
+*.exe
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs & Test Output
+*.log
+npm-debug.log*
+.coverage
